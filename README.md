@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ethan 👋
 
-<!--
-**itsmeethankim/itsmeethankim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at UC Irvine interested in web development, AI, and systems programming.
 
-Here are some ideas to get you started:
+### What I'm working on
+- 🎮 imposter.ai — a mobile-first party game for iOS
+- 📝 A journal + social posting client (Python, sockets, JSON)
+- ⚠️ A distributed alert network simulator (graphs, OOP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+- Python, C/C++
+- React, TypeScript, Vite, Tailwind
+- Git, Linux, VS Code
+
+### How to reach me
+- [LinkedIn](<https://www.linkedin.com/in/ethan-kim-58163432a/>)
+- [Email](mailto:<itsmeethankim@gmail.com>)
